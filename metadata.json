@@ -1,0 +1,6 @@
+{
+  "name": "Tic-Tac-Toe AI",
+  "description": "Unbeatable Tic-Tac-Toe game powered by Minimax algorithm with Alpha-Beta Pruning, game theory visualization, and interactive move analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
